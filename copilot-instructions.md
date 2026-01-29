@@ -1,0 +1,1 @@
+/home/nata/Documents/apps/Best seller section/best-sellers-theme/AGENTS.md
